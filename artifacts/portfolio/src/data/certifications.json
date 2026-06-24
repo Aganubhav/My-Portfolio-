@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Oracle Cloud Infrastructure AI Foundations Associate",
+    "issuer": "Oracle",
+    "icon": "oracle",
+    "link": "#"
+  },
+  {
+    "name": "HackerRank SQL (Gold Badge)",
+    "issuer": "HackerRank",
+    "icon": "hackerrank",
+    "link": "#"
+  },
+  {
+    "name": "HackerRank Python (Gold Badge)",
+    "issuer": "HackerRank",
+    "icon": "hackerrank",
+    "link": "#"
+  },
+  {
+    "name": "Udemy Python Programming",
+    "issuer": "Udemy",
+    "icon": "udemy",
+    "link": "#"
+  },
+  {
+    "name": "Machine Learning Workshop",
+    "issuer": "Institution",
+    "icon": "workshop",
+    "link": "#"
+  },
+  {
+    "name": "Tata Cybersecurity Simulation",
+    "issuer": "Tata",
+    "icon": "tata",
+    "link": "#"
+  },
+  {
+    "name": "Infosys Springboard",
+    "issuer": "Infosys",
+    "icon": "infosys",
+    "link": "#"
+  }
+]

@@ -1,0 +1,533 @@
+Build a modern, premium, recruiter-focused personal portfolio website for a Computer Science Engineering (Data Science) student named Anubhav Gautam.
+
+The website must look like a mix of a startup founder portfolio, AI engineer portfolio, and modern SaaS landing page.
+
+The portfolio should be fully responsive, mobile-friendly, SEO optimized, and easy to update in the future.
+
+Use:
+
+Next.js 15
+React
+TypeScript
+Tailwind CSS
+Framer Motion
+Shadcn UI
+Lucide Icons
+
+The website should be deployable on Vercel for free.
+
+DESIGN STYLE
+
+Create a premium dark theme.
+
+Color palette:
+
+Background: #0B0F19
+Primary: #3B82F6
+Secondary: #8B5CF6
+Accent: #06B6D4
+
+Design inspiration:
+
+Linear
+Vercel
+Stripe
+OpenAI
+
+Use:
+
+Smooth animations
+Glassmorphism cards
+Hover effects
+Animated gradients
+Scroll reveal animations
+Modern typography
+
+The website should immediately communicate:
+
+"GenAI Engineer | Data Analytics | Data Science | Software Development"
+
+IMPORTANT ARCHITECTURE
+
+Make all content dynamic.
+
+Create a folder:
+
+/data
+
+Inside create:
+
+profile.json
+projects.json
+experience.json
+certifications.json
+achievements.json
+skills.json
+
+All portfolio data must come from JSON files.
+
+When I add a new project or certification later, I should only need to update the JSON file.
+
+No hardcoded content.
+
+HERO SECTION
+
+Display:
+
+ANUBHAV GAUTAM
+
+Animated text:
+
+GenAI Engineer
+Data Analytics Enthusiast
+Data Science Student
+Problem Solver
+
+Buttons:
+
+View Resume
+
+View Projects
+
+Contact Me
+
+Social Icons:
+
+LinkedIn
+
+GitHub
+
+Email
+
+Location:
+
+Kanpur, Uttar Pradesh, India
+
+Show animated coding illustration or AI themed background.
+
+ABOUT SECTION
+
+Create a professional summary section.
+
+Content should be fetched from JSON.
+
+Highlight:
+
+GenAI Engineering
+Data Analytics
+SQL
+Machine Learning
+Data Science
+Prompt Engineering
+Model Evaluation
+
+Add statistics cards:
+
+Experience
+
+Projects
+
+Certifications
+
+Achievements
+
+Coding Profiles
+
+SKILLS SECTION
+
+Create skill categories:
+
+Programming
+
+Python
+
+Java
+
+C
+
+SQL
+
+Data Science
+
+Machine Learning
+
+Generative AI
+
+Prompt Engineering
+
+Model Evaluation
+
+Database
+
+MySQL
+
+DBMS
+
+Query Optimization
+
+Web Development
+
+HTML
+
+CSS
+
+JavaScript
+
+Tools
+
+Git
+
+GitHub
+
+VS Code
+
+Excel
+
+Oracle Cloud
+
+Display skills using:
+
+animated badges
+progress indicators
+hover effects
+EXPERIENCE SECTION
+
+Timeline style layout.
+
+Include:
+
+SoulAI & Outlier
+
+GenAI Engineer (Freelance)
+
+Key highlights:
+
+Prompt Engineering
+
+RLHF
+
+Model Evaluation
+
+MySQL
+
+Python
+
+LLMs
+
+Multimodal AI
+
+Pantech Solutions
+
+Industry Integrated Intern
+
+Highlights:
+
+Data Pipeline
+
+Python
+
+MySQL
+
+Oracle Cloud
+
+Predictive Analytics
+
+Deployment
+
+eDC IIT Delhi
+
+Campus Ambassador
+
+Highlights:
+
+Leadership
+
+Event Management
+
+Analytics
+
+Automation
+
+Use animated timeline cards.
+
+PROJECTS SECTION
+
+Create beautiful project cards.
+
+Each card must have:
+
+Project Image
+
+Tech Stack
+
+Description
+
+Features
+
+GitHub Button
+
+Live Demo Button
+
+Case Study Button
+
+Projects:
+
+College Management System Database
+
+Portfolio Website
+
+Student Grade Calculator
+
+RetryIQ – AI Payment Recovery Copilot
+
+For RetryIQ create featured project section.
+
+Add:
+
+Problem
+
+Solution
+
+Architecture
+
+Tech Stack
+
+Key Features
+
+Impact
+
+Screenshots placeholder
+
+CERTIFICATIONS SECTION
+
+Display certification cards.
+
+Include:
+
+Oracle Cloud Infrastructure AI Foundations Associate
+
+HackerRank SQL
+
+HackerRank Python
+
+Udemy Python Programming
+
+Machine Learning Workshop
+
+Tata Cybersecurity Simulation
+
+Infosys Springboard
+
+Use:
+
+Certificate badge
+
+Completion status
+
+Credential link placeholder
+
+ACHIEVEMENTS SECTION
+
+Create animated achievement cards.
+
+Include:
+
+AIR 27 ThinCOVATION 2025
+
+Qualified SIH 2025
+
+Young Turks 25
+
+Brandquezt
+
+Codequezt
+
+Coding Platforms
+
+Display counters.
+
+RESUME SECTION
+
+Add downloadable resume viewer.
+
+Features:
+
+Preview Resume PDF
+
+Download Resume
+
+Open in New Tab
+
+CONTACT SECTION
+
+Create a professional contact page.
+
+Fields:
+
+Name
+
+Email
+
+Message
+
+Subject
+
+Use EmailJS integration.
+
+Show:
+
+LinkedIn
+
+GitHub
+
+Email
+
+Location
+
+EXTRA SECTION (IMPORTANT)
+
+Create a dedicated Coding Profiles section.
+
+Include cards for:
+
+LeetCode
+
+HackerRank
+
+CodeChef
+
+GitHub
+
+Each card should display:
+
+Username
+
+Problems Solved
+
+Badges
+
+Ratings
+
+Profile Link
+
+Keep data editable from JSON.
+
+BLOG SECTION
+
+Create blog functionality.
+
+Use markdown files.
+
+Folder:
+
+/content/blog
+
+Future blog posts:
+
+Data Science
+
+SQL
+
+GenAI
+
+Machine Learning
+
+Interview Experiences
+
+Project Breakdowns
+
+No CMS required.
+
+Markdown based.
+
+ADMIN FRIENDLY FEATURE
+
+Create an admin-like content structure:
+
+/data
+
+profile.json
+projects.json
+experience.json
+skills.json
+achievements.json
+certifications.json
+blogs.json
+
+Adding a new project should require only:
+
+1 edit in projects.json
+
+and automatically appear.
+
+SEO
+
+Implement:
+
+Meta Tags
+
+Open Graph
+
+Twitter Cards
+
+Structured Data
+
+Sitemap
+
+robots.txt
+
+Dynamic Titles
+
+PERFORMANCE
+
+Lighthouse Score 95+
+
+Fast loading
+
+Lazy loaded images
+
+Code splitting
+
+Optimized assets
+
+DEPLOYMENT
+
+Prepare project for:
+
+Vercel
+
+Netlify
+
+Replit Deployments
+
+No backend required.
+
+BONUS FEATURES
+
+Add:
+
+Dark/Light Toggle
+
+Project Search
+
+Project Filter
+
+Animated Cursor
+
+Scroll Progress Bar
+
+Back To Top Button
+
+Visitor Counter
+
+GitHub Contribution Heatmap
+
+Typing Animation
+
+Particle Background
+
+3D Tilt Cards
+
+Loading Screen
+
+Command Palette (Ctrl + K)

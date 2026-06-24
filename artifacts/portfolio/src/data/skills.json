@@ -1,0 +1,22 @@
+[
+  {
+    "category": "Programming",
+    "skills": ["Python", "Java", "C", "SQL"]
+  },
+  {
+    "category": "Data Science",
+    "skills": ["Machine Learning", "Generative AI", "Prompt Engineering", "Model Evaluation"]
+  },
+  {
+    "category": "Database",
+    "skills": ["MySQL", "DBMS", "Query Optimization"]
+  },
+  {
+    "category": "Web Development",
+    "skills": ["HTML", "CSS", "JavaScript", "React", "TypeScript", "Tailwind CSS"]
+  },
+  {
+    "category": "Tools",
+    "skills": ["Git", "GitHub", "VS Code", "Excel", "Oracle Cloud"]
+  }
+]

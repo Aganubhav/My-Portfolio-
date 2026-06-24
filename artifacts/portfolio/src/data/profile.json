@@ -1,0 +1,18 @@
+{
+  "name": "Anubhav Gautam",
+  "tagline": "GenAI Engineer | Data Analytics | Data Science | Software Development",
+  "location": "Kanpur, Uttar Pradesh, India",
+  "bio": "I am a Computer Science Engineering student specializing in Data Science. My passion lies in solving complex problems using Generative AI, Machine Learning, and Data Analytics. I build intelligent systems that drive real-world impact.",
+  "socialLinks": {
+    "github": "https://github./AnubhavGautam",
+    "linkedin": "https://linkedin.com/in/anubhavgautam",
+    "email": "anubhav@example.com"
+  },
+  "stats": {
+    "projects": 15,
+    "certifications": 8,
+    "achievements": 5,
+    "codingProfiles": 4,
+    "experience": 2
+  }
+}

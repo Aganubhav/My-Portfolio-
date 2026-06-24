@@ -1,0 +1,42 @@
+[
+  {
+    "id": "retryiq",
+    "title": "RetryIQ – AI Payment Recovery Copilot",
+    "isFeatured": true,
+    "problem": "Payment failures cost businesses millions in lost revenue and churn.",
+    "solution": "An AI-powered recovery system using LLMs to personalize and optimize retry strategies based on user behavior.",
+    "architecture": "Event-driven architecture integrated with Machine Learning models for real-time decision making.",
+    "keyFeatures": ["Real-time monitoring", "AI-generated personalized messages", "Comprehensive analytics dashboard"],
+    "impact": "Significant reduction in payment failure rates and improved customer retention.",
+    "techStack": ["React", "Python", "LLMs", "AI", "Tailwind CSS"],
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": "cms",
+    "title": "College Management System Database",
+    "isFeatured": false,
+    "description": "Designed and implemented a comprehensive relational database system for managing college operations, student records, and faculty data.",
+    "techStack": ["SQL", "MySQL", "Database Design"],
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": "portfolio",
+    "title": "Portfolio Website",
+    "isFeatured": false,
+    "description": "A stunning, premium personal portfolio showcasing skills, projects, and achievements. Built with modern web technologies.",
+    "techStack": ["React", "Vite", "TypeScript", "Tailwind CSS"],
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": "grade-calc",
+    "title": "Student Grade Calculator",
+    "isFeatured": false,
+    "description": "A Python-based utility for processing student marks, calculating grades based on dynamic criteria, and generating performance reports.",
+    "techStack": ["Python", "Data Processing"],
+    "github": "#",
+    "demo": "#"
+  }
+]

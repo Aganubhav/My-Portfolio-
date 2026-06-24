@@ -1,0 +1,35 @@
+[
+  {
+    "company": "SoulAI & Outlier",
+    "role": "GenAI Engineer (Freelance)",
+    "date": "2023 - Present",
+    "description": [
+      "Worked on Prompt Engineering, Reinforcement Learning from Human Feedback (RLHF), and Model Evaluation.",
+      "Utilized Python and MySQL for robust data processing.",
+      "Contributed to the development and evaluation of Large Language Models (LLMs) and Multimodal AI systems."
+    ],
+    "techStack": ["Prompt Engineering", "RLHF", "Model Evaluation", "MySQL", "Python", "LLMs", "Multimodal AI"]
+  },
+  {
+    "company": "Pantech Solutions",
+    "role": "Industry Integrated Intern",
+    "date": "2023",
+    "description": [
+      "Built and optimized end-to-end data pipelines.",
+      "Developed predictive analytics models utilizing Python and Oracle Cloud.",
+      "Successfully deployed machine learning models into production environments."
+    ],
+    "techStack": ["Data Pipeline", "Python", "MySQL", "Oracle Cloud", "Predictive Analytics", "Deployment"]
+  },
+  {
+    "company": "eDC IIT Delhi",
+    "role": "Campus Ambassador",
+    "date": "2022 - 2023",
+    "description": [
+      "Demonstrated leadership and comprehensive event management skills.",
+      "Utilized analytics to track engagement and participation metrics.",
+      "Implemented automation tools to streamline ambassador workflows."
+    ],
+    "techStack": ["Leadership", "Event Management", "Analytics", "Automation"]
+  }
+]
